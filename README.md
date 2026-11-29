@@ -1,7 +1,7 @@
 # Implementation-of-Logistic-Regression-Using-Gradient-Descent
 
 ## AIM:
-To write a program to implement the the Logistic Regression Using Gradient Descent.
+To build a Logistic Regression model that predicts whether a student will be Placed (1) or Not Placed (0) based on their academic and profile details.
 
 ## Equipments Required:
 1. Hardware – PCs
