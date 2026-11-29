@@ -1,4 +1,4 @@
-# Implementation-of-Logistic-Regression-Using-Gradient-Descent
+# Implementation-of Logistic Regression Model to Predict the Placement Status of Student
 
 ## AIM:
 To build a Logistic Regression model that predicts whether a student will be Placed (1) or Not Placed (0) based on their academic and profile details.
